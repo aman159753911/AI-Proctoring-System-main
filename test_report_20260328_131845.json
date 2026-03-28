@@ -1,0 +1,27 @@
+{
+  "deep_testing": {
+    "tests_run": 26,
+    "successes": 24,
+    "failures": 1,
+    "errors": 1,
+    "skipped": 0,
+    "success_rate": 92.3076923076923
+  },
+  "failure_testing": {
+    "tests_run": 22,
+    "successes": 21,
+    "failures": 0,
+    "errors": 1,
+    "skipped": 0,
+    "success_rate": 95.45454545454545
+  },
+  "redteam_testing": {
+    "tests_run": 20,
+    "successes": 19,
+    "failures": 0,
+    "errors": 1,
+    "skipped": 0,
+    "success_rate": 95.0
+  },
+  "summary": {}
+}
